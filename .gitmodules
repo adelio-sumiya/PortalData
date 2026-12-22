@@ -1,6 +1,0 @@
-[submodule "FrontEnd"]
-	path = FrontEnd
-	url = https://github.com/rzaldii/portaldata-ex
-[submodule "BackEnd"]
-	path = BackEnd
-	url = https://github.com/rzaldii/portaldata-api
